@@ -1,0 +1,12 @@
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\bin\Debug\net6\KeepSkillsAndLvlForHeir.v1.1.2.deps.json
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\bin\Debug\net6\KeepSkillsAndLvlForHeir.v1.1.2.dll
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\bin\Debug\net6\KeepSkillsAndLvlForHeir.v1.1.2.pdb
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\KeepSkillsAndLvlForHeir.csproj.AssemblyReference.cache
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\KeepSkillsAndLvlForHeir.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\KeepSkillsAndLvlForHeir.AssemblyInfoInputs.cache
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\KeepSkillsAndLvlForHeir.AssemblyInfo.cs
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\KeepSkillsAndLvlForHeir.csproj.CoreCompileInputs.cache
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\KeepSkillsAndLvlForHeir.v1.1.2.dll
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\refint\KeepSkillsAndLvlForHeir.v1.1.2.dll
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\KeepSkillsAndLvlForHeir.v1.1.2.pdb
+C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\obj\Debug\net6\ref\KeepSkillsAndLvlForHeir.v1.1.2.dll

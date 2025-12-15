@@ -1,0 +1,12 @@
+is_global = true
+build_property.ModuleId = KeepSkillsAndLvlForHeir
+build_property.ModuleName = KeepSkillsAndLvlForHeir
+build_property.MSBuildProjectFullPath = C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir.csproj
+build_property.OutputPath = bin\x64\Debug\net472\
+build_property.RootNamespace = KeepSkillsAndLvlForHeir
+build_property.ProjectDir = C:\dev\Mod\KeepSkillsAndLvlForHeir\KeepSkillsAndLvlForHeir\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
