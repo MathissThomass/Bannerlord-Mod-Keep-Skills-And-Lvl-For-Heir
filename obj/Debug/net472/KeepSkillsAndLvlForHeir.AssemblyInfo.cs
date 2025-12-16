@@ -10,15 +10,15 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyCompanyAttribute("KeepSkillsAndLvlForHeir.v1.1.2")]
+[assembly: System.Reflection.AssemblyCompanyAttribute("KeepSkillsAndLvlForHeir.v1.3.10")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("0.0.1.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.0.1")]
-[assembly: System.Reflection.AssemblyProductAttribute("KeepSkillsAndLvlForHeir.v1.1.2")]
-[assembly: System.Reflection.AssemblyTitleAttribute("KeepSkillsAndLvlForHeir.v1.1.2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("0.0.1+3e8ce675d0b393c92d2907770875fdd0f236424b")]
+[assembly: System.Reflection.AssemblyProductAttribute("KeepSkillsAndLvlForHeir.v1.3.10")]
+[assembly: System.Reflection.AssemblyTitleAttribute("KeepSkillsAndLvlForHeir.v1.3.10")]
 [assembly: System.Reflection.AssemblyVersionAttribute("0.0.1.0")]
-[assembly: System.Reflection.AssemblyMetadataAttribute("RepositoryUrl", "")]
-[assembly: System.Reflection.AssemblyMetadataAttribute("GameVersion", "v1.1.2")]
+[assembly: System.Reflection.AssemblyMetadataAttribute("RepositoryUrl", "https://github.com/MathissThomass/Bannerlord-Mod-Keep-Skills-And-Lvl-For-Heir")]
+[assembly: System.Reflection.AssemblyMetadataAttribute("GameVersion", "v1.3.10")]
 
 // Généré par la classe MSBuild WriteCodeFragment.
 
